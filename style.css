@@ -82,6 +82,29 @@ body{
     background-color: var(--whi); /* Example: orange when active */
 }
 
+#how-to{
+    background-color: var(--drk_blur);
+    color: var(--whi);
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    filter: drop-shadow(1px 2px 2px rgba(0, 0, 0, 0.5));
+    cursor: pointer;
+    
+    margin-bottom: 5px;
+    font-family: "Audiowide", sans-serif;
+    font-size: 20px;
+
+}
+
+#how-to:hover{
+    background-color: var(--oran); /* Example: orange when active */
+}
+#how-to:active{
+    color: var(--drk_blur);
+    background-color: var(--whi); /* Example: orange when active */
+}
+
 #p_grid{
     background-color: var(--purp);
     display: grid;
@@ -130,4 +153,34 @@ body{
 
 .pop{
     animation: pop 0.15s ease;
+}
+
+#modal{
+    position: fixed;
+    display: none;
+    background-color:#1c1f2b;
+    border-radius: 20px;
+    padding: 20px;
+    width: min(450px, 80vw);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    #m-content{
+        color: var(--whi)
+    }
+
+    #close-modal{
+    background-color: var(--drk_blur);
+    color: var(--whi);
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    filter: drop-shadow(1px 2px 2px rgba(0, 0, 0, 0.5));
+    cursor: pointer;
+    
+    margin-bottom: 1px;
+    font-family: "Audiowide", sans-serif;
+    }
+
 }

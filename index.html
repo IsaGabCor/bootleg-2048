@@ -17,6 +17,7 @@
                 <div id="best"><h2>Best: 0</h2></div>
             </div>
             <button id="new-game" onclick="newGame()">NEW GAME</button>
+            <button id="how-to" onclick="showModal()">?</button>
             <div id="p_grid"> <!--Playing Grid-->
                 <div class="tile"> </div>
                 <div class="tile"> </div>
@@ -36,6 +37,16 @@
                 <div class="tile"> </div>
             </div>
         </div>
+
+        <div id="modal">
+                <div id="m-content">
+                    <h2>How to Play</h2>
+                    <p>Use arrow keys to move tiles left, right, up, and down.
+                        Match numbers to build up tiles to 2048.
+                    </p>
+                </div>
+            </div>
+
     </div>
     <script src="script.js"></script>
 </body>

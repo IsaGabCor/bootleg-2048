@@ -151,6 +151,16 @@ function check2048(){
     return board.some(row => row.some(val => val === 2048));
 }
 
+function showModal(){
+    let modal = document.querySelector('#modal');
+    console.log("current display:", modal.style.display);
+    if(modal.style.display === "flex"){
+        modal.style.display = "none";
+    } else {
+        modal.style.display = "flex";
+    }
+}
+
 //-----row sliding functions-------
 
 //this function takes in a single row and returns the slid
@@ -308,6 +318,8 @@ let board = [
 //other data
 let intervalID = 0;
 let toAnimate = [];
+
+let modalShow = false;
 
 //user data
 let score = 0;
